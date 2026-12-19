@@ -1,5 +1,8 @@
 # no-show-reducer — measurements (2026-11-12)
 
+Re-verified 2026-11-17: Zenoti 2026 platform data (salon no-shows
+1-4%) stands; annual figure, no newer edition. Tests 46/46 green.
+
 ## Tests
 
 - Suite: `tests/test_no_show_reducer.py`, 46 tests.
