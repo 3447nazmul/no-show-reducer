@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.0 - data re-verified 2026-11-17 (no code change)
+
+- Zenoti 2026 platform data (salon no-shows 1-4%) stands; annual
+  figure, no newer edition. The skill stays out of salons for that
+  reason.
+- Tests re-run 2026-11-17: 46/46 green. No version bump.
+
 ## 0.1.0 - 2026-11-12
 
 First release.
